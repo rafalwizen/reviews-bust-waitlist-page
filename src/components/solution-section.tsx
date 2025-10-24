@@ -12,7 +12,7 @@ export function SolutionSection() {
                 </div>
 
                 <div className="space-y-6 max-w-3xl mx-auto">
-                    <Card className="border-2 transition-all duration-300 hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-100">
+                    <Card className="border-2 transition-all hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-100">
                         <CardContent className="p-6 md:p-8">
                             <div className="flex gap-4">
                                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold">
@@ -28,7 +28,7 @@ export function SolutionSection() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-2 transition-all duration-300 hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-200">
+                    <Card className="border-2 transition-all hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-200">
                         <CardContent className="p-6 md:p-8">
                             <div className="flex gap-4">
                                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold">
@@ -44,7 +44,7 @@ export function SolutionSection() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-2 transition-all duration-300 hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-300">
+                    <Card className="border-2 transition-all hover:shadow-md animate-in fade-in slide-in-from-left-4 duration-1000 delay-300">
                         <CardContent className="p-6 md:p-8">
                             <div className="flex gap-4">
                                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold">

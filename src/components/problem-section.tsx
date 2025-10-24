@@ -13,7 +13,7 @@ export function ProblemSection() {
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-                    <Card className="border-2 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-100">
+                    <Card className="border-2 transition-all hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-100">
                         <CardContent className="pt-8 pb-8 space-y-4">
                             <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                                 <Star className="h-6 w-6 text-primary" />
@@ -25,7 +25,7 @@ export function ProblemSection() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-2 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
+                    <Card className="border-2 transition-all hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
                         <CardContent className="pt-8 pb-8 space-y-4">
                             <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                                 <TrendingUp className="h-6 w-6 text-primary" />
@@ -37,7 +37,7 @@ export function ProblemSection() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-2 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
+                    <Card className="border-2 transition-all hover:shadow-lg hover:-translate-y-1 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
                         <CardContent className="pt-8 pb-8 space-y-4">
                             <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
                                 <MessageSquare className="h-6 w-6 text-primary" />
